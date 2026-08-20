@@ -1,0 +1,54 @@
+body {
+    background:
+    radial-gradient(circle at 15% 85%, rgba(168,85,247,0.14), transparent 50%),
+      radial-gradient(circle at 85% 15%, rgba(20,184,166,0.12), transparent 50%),
+      #0a0a0d;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.container {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: lighter;
+    font-size: small;
+    color: rgb(206, 206, 206);
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+    background: none;
+      margin: 2rem;
+      border-radius: 1rem;
+      border: 2px dashed hsla(0, 0%, 73%, 0.226);
+    transition: 0.3s;
+}
+.container:hover {
+    background-color: hsla(0, 0%, 73%, 0.048);
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+#passwordInput {
+    background-color: hsla(0, 0%, 75%, 0.226);
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+    text-align: center;
+    font-size: 1.5rem;
+    border: none;
+    width: 15rem;
+    height: 3rem;
+    border-radius: 1.5rem;
+    border: 1px solid rgb(207, 207, 207);
+}
+#generateBtn {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: medium;
+    padding: 10px;
+    border-radius: 1rem;
+    background: none;
+    color: white;
+    border: 1px solid rgb(207, 207, 207);
+    cursor: pointer;
+}
